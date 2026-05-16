@@ -1,0 +1,17 @@
+venv/
+venv_310/
+__pycache__/
+*.py[cod]
+*$py.class
+.DS_Store
+.ipynb_checkpoints/
+*.png
+*.gif
+*.jpg
+*.jpeg
+!actor_critic_comparison.png
+!baseline_experiment.png
+!lab_comparison.png
+!reinforce_comparison.png
+!task3_comparison.png
+!hopper_random.gif
